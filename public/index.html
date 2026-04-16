@@ -80,6 +80,24 @@
       min-height: calc(100vh - 60px);
     }
 
+    #offerSection {
+      display: grid;
+      grid-template-columns: 480px 1fr;
+      min-height: calc(100vh - 60px);
+    }
+
+    #docsSection .wrapper {
+      display: grid;
+      grid-template-columns: 480px 1fr;
+      min-height: calc(100vh - 60px);
+    }
+
+    @media (max-width: 900px) {
+      .wrapper, #offerSection {
+        grid-template-columns: 1fr;
+      }
+    }
+
     /* ── FORM PANEL ── */
     .form-panel {
       background: var(--navy2);
@@ -523,9 +541,7 @@
   </nav>
 
   <div class="wrapper">
-
-    <!-- ── FORM ── -->
-    <div class="form-panel">
+      <div class="form-panel">
       <div class="panel-title">Generate Offer Letter</div>
 
       <form id="offerForm">
@@ -703,8 +719,8 @@
         </div>
       </div>
     </div>
-
   </div>
+</div>
 
   <script>
     // ── Helpers ──────────────────────────────────────────────────────────────

@@ -432,7 +432,7 @@ async function sendMsaAcceptanceNotification(msa, signature, clientRole, accepte
     from: `"Novashield Offer System" <${process.env.EMAIL_USER}>`,
     to: process.env.EMAIL_USER,
     subject: `✅ MSA Accepted — ${msa.clientName}`,
-    attachments: [{ filename: `Signed_MSA_${msa.clientName.replace(/\\s+/g, '_')}.pdf`, content: pdfBuffer, contentType: 'application/pdf' }],
+    attachments: [{ filename: `Signed_MSA_${msa.clientName.replace(/\s+/g, '_')}.pdf`, content: pdfBuffer, contentType: 'application/pdf' }],
     html: `<p>Client <strong>${msa.clientName}</strong> has signed their MSA on ${acceptedDate}. See attached PDF.</p>`
   });
 
@@ -441,7 +441,7 @@ async function sendMsaAcceptanceNotification(msa, signature, clientRole, accepte
     from: `"Novashield Cybertech LLP" <${process.env.EMAIL_USER}>`,
     to: msa.clientEmail,
     subject: `Your Signed Master Service Agreement — Novashield Cybertech LLP`,
-    attachments: [{ filename: `Signed_MSA_${msa.clientName.replace(/\\s+/g, '_')}.pdf`, content: pdfBuffer, contentType: 'application/pdf' }],
+    attachments: [{ filename: `Signed_MSA_${msa.clientName.replace(/\s+/g, '_')}.pdf`, content: pdfBuffer, contentType: 'application/pdf' }],
     html: `<!DOCTYPE html>
 <html>
 <head><meta charset="utf-8"></head>
